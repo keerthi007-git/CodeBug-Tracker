@@ -96,3 +96,12 @@ h2 {
 #errorMessage {
   color: #c62828;
 }
+/* Feature branch enhancement */
+button:hover {
+    transform: translateY(-1px);
+    transition: 0.2s ease;
+}
+
+button {
+    cursor: pointer;
+}
