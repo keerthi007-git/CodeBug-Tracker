@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CodeBug Tracker</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>🐛 CodeBug Tracker</h1>
+
+    <p class="subtitle">
+      Record coding errors and remember their solutions.
+    </p>
+
+    <form id="bugForm">
+
+      <input
+        type="text"
+        id="title"
+        placeholder="Bug title"
+        required
+      >
+
+      <textarea
+        id="error"
+        placeholder="What error did you get?"
+        required
+      ></textarea>
+
+      <textarea
+        id="solution"
+        placeholder="How did you solve it?"
+        required
+      ></textarea>
+
+      <input
+        type="text"
+        id="technology"
+        placeholder="Technology (e.g. Express.js)"
+        required
+      >
+
+      <input
+        type="date"
+        id="date"
+        required
+      >
+
+      <button type="submit">
+        Add Bug
+      </button>
+
+    </form>
+
+    <h2>My Bugs</h2>
+
+    <p id="loading">Loading bugs...</p>
+
+    <p id="errorMessage"></p>
+
+    <div id="bugList"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
